@@ -812,8 +812,8 @@ const properties = [
     "alt": "2 dormitorios con ascensor en Church Street - Church-4"
   },
   {
-    "id": "120-58-3C",
-    "internalCode": "120-58-3C",
+    "id": "NYA-MW-01",
+    "internalCode": "NYA-MW-01",
     "type": "2br",
     "badge_es": "2 dormitorios",
     "badge_en": "2 Bedrooms",
@@ -831,18 +831,18 @@ const properties = [
     "extra_en": "Elevator · Laundry · Dishwasher",
     "price_label_es": "Consultar precios",
     "price_label_en": "Ask for rates",
-    "cover": "/assets/images/departments/120-58-3C/cover.jpg",
+    "cover": "/assets/images/departments/NYA-MW-01/cover.jpg",
     "gallery": [
-      "/assets/images/departments/120-58-3C/1.jpg",
-      "/assets/images/departments/120-58-3C/2.jpg",
-      "/assets/images/departments/120-58-3C/3.jpg"
+      "/assets/images/departments/NYA-MW-01/1.jpg",
+      "/assets/images/departments/NYA-MW-01/2.jpg",
+      "/assets/images/departments/NYA-MW-01/3.jpg"
     ],
     "video": "",
-    "alt": "2 dormitorios moderno en Midtown West - 120-58-3C"
+    "alt": "2 dormitorios moderno en Midtown West - NYA-MW-01"
   },
   {
-    "id": "120-58-5C",
-    "internalCode": "120-58-5C",
+    "id": "NYA-MW-02",
+    "internalCode": "NYA-MW-02",
     "type": "1br",
     "badge_es": "1 dormitorio",
     "badge_en": "1 Bedroom",
@@ -860,18 +860,18 @@ const properties = [
     "extra_en": "Elevator · A/C",
     "price_label_es": "Consultar precios",
     "price_label_en": "Ask for rates",
-    "cover": "/assets/images/departments/120-58-5C/cover.jpg",
+    "cover": "/assets/images/departments/NYA-MW-02/cover.jpg",
     "gallery": [
-      "/assets/images/departments/120-58-5C/1.jpg",
-      "/assets/images/departments/120-58-5C/2.jpg",
-      "/assets/images/departments/120-58-5C/3.jpg"
+      "/assets/images/departments/NYA-MW-02/1.jpg",
+      "/assets/images/departments/NYA-MW-02/2.jpg",
+      "/assets/images/departments/NYA-MW-02/3.jpg"
     ],
     "video": "",
-    "alt": "1 dormitorio moderno en Midtown West - 120-58-5C"
+    "alt": "1 dormitorio moderno en Midtown West - NYA-MW-02"
   },
   {
-    "id": "120-58-4D",
-    "internalCode": "120-58-4D",
+    "id": "NYA-MW-03",
+    "internalCode": "NYA-MW-03",
     "type": "2br",
     "badge_es": "2 dormitorios",
     "badge_en": "2 Bedrooms",
@@ -889,14 +889,14 @@ const properties = [
     "extra_en": "Elevator · Laundry · Dishwasher",
     "price_label_es": "Consultar precios",
     "price_label_en": "Ask for rates",
-    "cover": "/assets/images/departments/120-58-4D/cover.jpg",
+    "cover": "/assets/images/departments/NYA-MW-03/cover.jpg",
     "gallery": [
-      "/assets/images/departments/120-58-4D/1.jpg",
-      "/assets/images/departments/120-58-4D/2.jpg",
-      "/assets/images/departments/120-58-4D/3.jpg"
+      "/assets/images/departments/NYA-MW-03/1.jpg",
+      "/assets/images/departments/NYA-MW-03/2.jpg",
+      "/assets/images/departments/NYA-MW-03/3.jpg"
     ],
     "video": "",
-    "alt": "2 dormitorios moderno en Midtown West - 120-58-4D"
+    "alt": "2 dormitorios moderno en Midtown West - NYA-MW-03"
   },
   {
     "id": "712W-175",

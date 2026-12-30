@@ -532,61 +532,61 @@
     "alt": "Departamento Church-4 en Manhattan"
   },
   {
-    "id": "120-58-3C",
+    "id": "NYA-MW-01",
     "type": "2br",
     "badge": "2 Bedrooms",
     "demand": "",
-    "zone": "120-58",
-    "name": "120-58-3C",
+    "zone": "Midtown West",
+    "name": "NYA-MW-01",
     "guests": "5 huéspedes",
     "bathrooms": "1 baño",
     "extra": "Ascensor · Laundry · Dishwasher",
     "price": 0,
-    "cover": "/assets/images/departments/120-58-3C/cover.jpg",
+    "cover": "/assets/images/departments/NYA-MW-01/cover.jpg",
     "gallery": [
-      "/assets/images/departments/120-58-3C/1.jpg",
-      "/assets/images/departments/120-58-3C/2.jpg"
+      "/assets/images/departments/NYA-MW-01/1.jpg",
+      "/assets/images/departments/NYA-MW-01/2.jpg"
     ],
     "video": "",
-    "alt": "Departamento 120-58-3C en Manhattan"
+    "alt": "Departamento NYA-MW-01 en Manhattan"
   },
   {
-    "id": "120-58-5C",
+    "id": "NYA-MW-02",
     "type": "1br",
     "badge": "1 Bedroom",
     "demand": "",
-    "zone": "120-58",
-    "name": "120-58-5C",
+    "zone": "Midtown West",
+    "name": "NYA-MW-02",
     "guests": "5 huéspedes",
     "bathrooms": "1 baño",
     "extra": "Ascensor · Laundry · A/C",
     "price": 0,
-    "cover": "/assets/images/departments/120-58-5C/cover.jpg",
+    "cover": "/assets/images/departments/NYA-MW-02/cover.jpg",
     "gallery": [
-      "/assets/images/departments/120-58-5C/1.jpg",
-      "/assets/images/departments/120-58-5C/2.jpg"
+      "/assets/images/departments/NYA-MW-02/1.jpg",
+      "/assets/images/departments/NYA-MW-02/2.jpg"
     ],
     "video": "",
-    "alt": "Departamento 120-58-5C en Manhattan"
+    "alt": "Departamento NYA-MW-02 en Manhattan"
   },
   {
-    "id": "120-58-4D",
+    "id": "NYA-MW-03",
     "type": "2br",
     "badge": "2 Bedrooms",
     "demand": "",
-    "zone": "120-58",
-    "name": "120-58-4D",
+    "zone": "Midtown West",
+    "name": "NYA-MW-03",
     "guests": "5 huéspedes",
     "bathrooms": "2 baños",
     "extra": "Ascensor · Laundry · Dishwasher",
     "price": 0,
-    "cover": "/assets/images/departments/120-58-4D/cover.jpg",
+    "cover": "/assets/images/departments/NYA-MW-03/cover.jpg",
     "gallery": [
-      "/assets/images/departments/120-58-4D/1.jpg",
-      "/assets/images/departments/120-58-4D/2.jpg"
+      "/assets/images/departments/NYA-MW-03/1.jpg",
+      "/assets/images/departments/NYA-MW-03/2.jpg"
     ],
     "video": "",
-    "alt": "Departamento 120-58-4D en Manhattan"
+    "alt": "Departamento NYA-MW-03 en Manhattan"
   },
   {
     "id": "712W-175",
